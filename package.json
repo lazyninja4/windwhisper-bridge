@@ -1,0 +1,13 @@
+{
+    "name": "windwhisper-bridge",
+    "version": "1.0.0",
+    "description": "Cloud relay for ESP32 and React",
+    "main": "bridge.cjs",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node bridge.cjs"
+    },
+    "dependencies": {
+        "ws": "^8.18.0"
+    }
+}
